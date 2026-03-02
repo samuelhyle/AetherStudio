@@ -1,0 +1,7 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html,body{height:100%; background:#050507; color:#F9FAFB;}
+.card{ @apply rounded-3xl border border-white/10 bg-black/30 backdrop-blur-sm; }
+.input{ @apply w-full rounded-2xl border border-white/15 bg-black/20 p-3 text-sm outline-none; }
+.btn{ @apply inline-flex items-center justify-center rounded-full px-5 py-2 text-sm border border-white/15 hover:bg-white/5; }
+.btn-primary{ @apply btn; background-image: linear-gradient(90deg,#3A86FF,#8B5CF6,#FF5EA2); border: 0; color: white; }
+.gradient-text{ background: linear-gradient(90deg,#3A86FF,#8B5CF6,#FF5EA2); -webkit-background-clip:text; background-clip:text; color: transparent; }
