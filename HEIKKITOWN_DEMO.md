@@ -1,0 +1,1 @@
+- 2026-03-29 21:06:36 | run=0bc7ff87-a3a5-4bc8-a0cf-b713105e7646 attempt=1786b619-e95c-4214-8fac-0a289c095e56 strategy=demo
